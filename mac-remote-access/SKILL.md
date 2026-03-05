@@ -90,3 +90,4 @@ sudo launchctl load /Library/LaunchDaemons/com.telnyx.wireguard.plist
 ```
 
 **FileVault note:** Full power cycle requires keyboard entry of FileVault password. Regular OS update reboots resume the logged-in session automatically — no action needed.
+# mac-remote-access skill
