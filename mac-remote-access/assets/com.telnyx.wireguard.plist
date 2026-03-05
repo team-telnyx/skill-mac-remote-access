@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.telnyx.wireguard</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/bash</string>
+        <!-- UPDATE THIS PATH to where you saved wg-start.sh -->
+        <string>/Users/YOURUSERNAME/clawd/skills/telnyx-network/wg-start.sh</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/var/log/wireguard.log</string>
+    <key>StandardErrorPath</key>
+    <string>/var/log/wireguard.log</string>
+</dict>
+</plist>
